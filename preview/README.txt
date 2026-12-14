@@ -1,0 +1,1 @@
+QRI preview v2. Extract and open preview/index.html. Two independent horizontal strips; drag with mouse, swipe on touch, or use mouse wheel over a strip. Click cards or Q menu to navigate. Not deployed. QUARI and Quantum Questions direct links remain pending.
