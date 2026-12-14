@@ -209,6 +209,13 @@ a,button{touch-action:manipulation}
 @media (prefers-reduced-motion: reduce){
   .splash{ transition: none; }
 }
+/* New website invitation */
+.new-site-invite{margin:0 0 24px;padding:18px 20px;border:1px solid #23535d;border-radius:var(--radius);background:#07151e}
+.new-site-invite h2{margin:0 0 6px;color:#72f4ef;font-size:22px;line-height:1.25}
+.new-site-invite p{margin:0 0 12px;color:var(--muted)}
+.new-site-invite .btn{background:#0b303b;border-color:#49cbd0;color:#9dfff7}
+.new-site-invite .btn:hover{background:#164955}
+.new-site-invite .btn:focus-visible{outline:2px solid #72f4ef;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -247,6 +254,11 @@ a,button{touch-action:manipulation}
 <section class="hero" id="main">
   <div class="container hero-grid">
     <div>
+      <aside class="new-site-invite" aria-label="New QRI website">
+        <h2>A New QRI Experience</h2>
+        <p>Explore our redesigned interface. Same philosophy. A whole new experience.</p>
+        <a class="btn" href="/preview/">Explore the New QRI <span aria-hidden="true">→</span></a>
+      </aside>
       <div class="kicker">Independent Research</div>
       <h1>Where curiosity<br>becomes structure</h1>
       <p class="lead">We explore the frontier between imagination, energy, and structure. QRI is a home for serious, open inquiry that turns raw potential into clear results.</p>
