@@ -18,3 +18,19 @@
 }
 
 .community-button{display:block;text-align:center;padding:12px 10px;border:1px solid #49cbd0;border-radius:8px;background:#0b303b;color:#9dfff7;font-weight:700;text-decoration:none}.community-button:hover{background:#164955;color:#fff}
+
+/* Mobile preview: keep both navigation rows near the initial viewport. */
+@media(max-width:760px){
+  .phone{height:60svh;}
+  .screen{padding:6px 12px 2px;}
+  .content{padding:4px 10px 4px;}
+  #page-home .hero{max-width:min(240px,56vw,29svh);margin-bottom:8px;}
+  #page-home h1,#page-home h2{margin:8px 0;line-height:1.2;}
+  #page-home p{margin:8px 0;line-height:1.4;}
+  #q{flex:0 0 50px;width:54px;padding:2px;}
+  #menu{bottom:60px;}
+  .rail{padding:3px 8px;}
+  .track{padding:3px;gap:8px;}
+  .layout .rail.row-1 .tile{flex:0 0 clamp(88px,31vw,140px);min-width:0;padding:0;}
+  .layout .rail.row-2 .tile{flex:0 0 clamp(70px,24vw,110px);min-width:0;padding:0;}
+}
